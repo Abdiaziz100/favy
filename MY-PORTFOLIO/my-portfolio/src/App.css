@@ -1,0 +1,59 @@
+.sidebar-open {
+  left: 0 !important;
+}
+
+.sidebar-link {
+  transition: all 0.3s ease;
+}
+
+.sidebar-link:hover {
+  color: #667eea !important;
+  transform: translateX(10px);
+  background: rgba(102, 126, 234, 0.2);
+  border-radius: 10px;
+  padding-left: 15px;
+}
+
+.social-icon {
+  transition: all 0.3s ease;
+  padding: 10px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.1);
+  width: 45px;
+  height: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+}
+
+.social-icon:hover {
+  background: rgba(102, 126, 234, 0.3);
+  transform: scale(1.1);
+  color: #667eea !important;
+}
+
+.lets-talk-btn {
+  background: linear-gradient(135deg, #667eea, #764ba2) !important;
+  border: none !important;
+  box-shadow: 0 10px 30px rgba(102, 126, 234, 0.4);
+  border-radius: 50px;
+}
+
+.lets-talk-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 15px 40px rgba(102, 126, 234, 0.6);
+}
+
+.mobile-toggle {
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(20px);
+  background: rgba(102, 126, 234, 0.9);
+}
+
+@media (max-width: 991px) {
+  main {
+    padding-left: 20px !important;
+  }
+}
+
